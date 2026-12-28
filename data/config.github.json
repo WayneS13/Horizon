@@ -161,7 +161,7 @@
     "default_group_limit": null
   },
   "webhook": {
-    "enabled": true,
+    "enabled": false,
     "url_env": "HORIZON_WEBHOOK_URL",
     "delivery": "summary",
     "overview_position": "first",
@@ -171,12 +171,7 @@
     "languages": [
       "zh"
     ],
-    "request_body": {
-      "token": "${PUSHPLUS_TOKEN}",
-      "title": "#{message_title}",
-      "content": "#{summary}",
-      "template": "markdown"
-    },
+    "request_body": {},
     "headers": ""
   }
 }
