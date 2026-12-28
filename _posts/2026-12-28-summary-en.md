@@ -6,147 +6,210 @@ lang: "en"
 ---
 
 {% raw %}
-> From 50 items, 8 important content pieces were selected
+> From 55 items, 11 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [OpenSSH 10.7 Released with Bug Fixes and Crypto Updates](#item-tech-news-1) ⭐️ 8.0/10
-2. [China's First Artificial Intelligence Law Draft Submitted for Review](#item-tech-news-2) ⭐️ 8.0/10
-3. [Critical Cacti Vulnerability Allows Unauthenticated Admin Creation](#item-tech-news-3) ⭐️ 8.0/10
-4. [NVIDIA Warp Framework Gains High Daily Star Growth on GitHub](#item-tech-news-4) ⭐️ 7.0/10
-5. [MinerU Transforms Complex Documents Into LLM-Ready Formats](#item-tech-news-5) ⭐️ 7.0/10
-6. [Running Linux on M4 Max Delivers Up to 2.8x Battery Life](#item-tech-news-6) ⭐️ 7.0/10
-7. [Unitree Open-Sources Dex5-S Dexterous Hand Pen-Spinning and Teleoperation Skills](#item-tech-news-7) ⭐️ 7.0/10
+1. [OpenSSH 10.7 Released with Post-Quantum Adjustments](#item-tech-news-1) ⭐️ 9.0/10
+2. [Linux man-pages Project Unmaintained Due to Funding Shortfall](#item-tech-news-2) ⭐️ 9.0/10
+3. [Open-Source Tool Checks for Anthropic's Undocumented Claude Device Inspection Module](#item-tech-news-3) ⭐️ 8.0/10
+4. [Hacking the SpaceX Starlink User Terminal](#item-tech-news-4) ⭐️ 8.0/10
+5. [China Submits First Draft Artificial Intelligence Law for NPC Review](#item-tech-news-5) ⭐️ 8.0/10
+6. [Critical Cacti Vulnerability Allows Unauthenticated Admin Creation on Specific Nginx Setups](#item-tech-news-6) ⭐️ 8.0/10
+7. [BitterSecurity Releases Decepticon Autonomous Hacking Agent](#item-tech-news-7) ⭐️ 7.0/10
+8. [NVIDIA Warp Framework for High-Performance GPU Simulation](#item-tech-news-8) ⭐️ 7.0/10
+9. [lusor-ai/lusor: Deploying Real Mobile Devices in the Cloud for AI Agents](#item-tech-news-9) ⭐️ 7.0/10
 
 **Technology Blog**
-1. [From Vendor Forks to Native Plugins in vLLM Ascend](#item-tech-blog-1) ⭐️ 9.0/10
+1. [From Vendor Forks to Native Plugins: Inside vLLM Ascend](#item-tech-blog-1) ⭐️ 9.0/10
+2. [Serving the 482B MAGI-2 MoE Diffusion Model on vLLM-Omni](#item-tech-blog-2) ⭐️ 8.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [OpenSSH 10.7 Released with Bug Fixes and Crypto Updates](https://www.openssh.org/releasenotes.html) ⭐️ 8.0/10
+### [OpenSSH 10.7 Released with Post-Quantum Adjustments](https://www.openssh.org/releasenotes.html) ⭐️ 9.0/10
 
-OpenSSH 10.7 has been released, featuring an unprecedented volume of bug fixes and security updates accumulated over a 2.5-month cycle. The release also includes the project's initial response to vulnerabilities in classical cryptography, such as Finite Field and Elliptic Curve cryptography in 256-bit prime fields.
+OpenSSH 10.7 has been released, featuring an unprecedented volume of bug fixes and the project's initial adjustments for post-quantum cryptography. According to the release notes, more changes were committed in the 2.5 months between versions 10.6 and 10.7 than in the entirety of 2025. This update begins addressing growing uncertainties around classical cryptography, specifically Finite Field and 256-bit prime field Elliptic Curve cryptography.
 
 hackernews · hellcow · Dec 28, 13:41 · [Discussion](https://news.ycombinator.com/item?id=51087429)
 
-**「Background」** OpenSSH is a widely used suite of secure networking utilities based on the SSH protocol, providing encrypted communication sessions for remote system administration and file transfers.
+**「Background」** OpenSSH provides secure encrypted communications over an insecure network by implementing the SSH protocol suite. Recently, the project has received an influx of security bug reports, many driven by findings from AI models or AI-assisted analysis tools.
 
-**「Impact」** Administrators updating to OpenSSH 10.7 should review their configurations and prepare for changes, as the release addresses critical security fixes and begins adapting to emerging post-quantum cryptographic concerns.
+**「Community Discussion」** Commenters welcomed the departure from older cryptographic practices and discussed the operational realities of adopting post-quantum updates. Users noted that propagation across enterprise distributions will likely take considerable time, especially since both client and server ends must upgrade.
 
-**「Community Discussion」** Commenters discussed the absence of Ed448 support in classic or hybrid modes, questioned potential nonce reuse concerns with ECDSA, and noted concerns regarding the removal of compression features.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.openssh.org/releasenotes.html">OpenSSH: Release Notes</a></li>
 
-**Tags**: `#openssh`, `#security`, `#systems`, `#cryptography`, `#networking`
+</ul>
+</details>
+
+**Tags**: `#OpenSSH`, `#Security`, `#Cryptography`, `#Software Releases`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [China's First Artificial Intelligence Law Draft Submitted for Review](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) ⭐️ 8.0/10
+### [Linux man-pages Project Unmaintained Due to Funding Shortfall](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) ⭐️ 9.0/10
 
-China's first comprehensive Artificial Intelligence Law draft has been submitted to the National People's Congress Standing Committee for its initial review. Comprising 6 chapters and 81 articles, the draft establishes provisions for AI development, governance, and international cooperation, while setting up a full lifecycle risk prevention system, a tiered classification governance mechanism, and clear legal liabilities for safety violations.
+The essential Linux man-pages project is reportedly no longer maintained due to a lack of funding. The cessation of maintenance for this core documentation resource impacts developers and system administrators relying on its reference materials.
 
-telegram · zaihuapd · Dec 28, 08:18
+hackernews · LawnGnome · Dec 28, 20:16 · [Discussion](https://news.ycombinator.com/item?id=51093501)
 
-**「Background」** Legislative bodies and regulators globally have been working to establish binding legal frameworks to govern AI technologies, balancing industry innovation with national security and risk management.
+**「Background」** The Linux man-pages project provides foundational reference manual pages for the Linux operating system and its C library interfaces. Long-term maintenance of the project has historically depended on dedicated maintainers and external funding support.
 
-**「Impact」** Organizations developing and deploying AI systems in China will need to prepare for compliance with new mandatory safety obligations, tiered risk classifications, and lifecycle regulatory oversight once the law is enacted.
+**「Impact」** Without ongoing maintenance, users and distributions risk encountering outdated system documentation, unpatched reference errors, and missing descriptions for new kernel and library features.
 
-**Tags**: `#artificial intelligence`, `#ai governance`, `#regulation`, `#law`
+**「Community Discussion」** Commenters expressed deep concern over the loss of expert human documentation maintenance, while debating whether AI tools can effectively replace manual curation. Some participants shared personal experiences highlighting the irreplaceable quality of rigorously maintained man-pages.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://man7.org/linux/man-pages/">Linux man pages online</a></li>
+<li><a href="https://lwn.net/Articles/504952/">Updates and an announcement from LWN [ LWN .net]</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#linux`, `#open source`, `#documentation`, `#operating systems`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Critical Cacti Vulnerability Allows Unauthenticated Admin Creation](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html) ⭐️ 8.0/10
+### [Open-Source Tool Checks for Anthropic's Undocumented Claude Device Inspection Module](https://github.com/LayoutXML/Umber-Finch-check) ⭐️ 8.0/10
 
-A critical vulnerability affecting Cacti versions 1.2.0 through 1.2.31 allows unauthenticated attackers to create permanent administrator accounts under specific server misconfigurations. Tracked as GHSA-qpc4-4j9q-wc9g with a CVSS score of 9.8, the flaw occurs when Nginx passes requests to PHP-FPM without first verifying whether the target file exists. A public proof-of-concept exploit is available, and no official patch has been released yet.
+An open-source detection tool has been released to check devices for an encrypted executable and telemetry associated with Anthropic's Claude desktop application. The underlying Umber Finch module was found during offline testing to execute 153 system queries, collecting hardware identifiers, network proxy settings, and peripheral activity into a 136-field report. Anthropic acknowledged the module, stating it was a limited test aimed at detecting account farms and unauthorized access reselling, and confirmed that the test has been disabled.
 
-telegram · zaihuapd · Dec 28, 13:57
+hackernews · prototo3 · Dec 28, 20:36 · [Discussion](https://news.ycombinator.com/item?id=51093851)
 
-**「Background」** Cacti is a widely used open-source network monitoring and graphing tool built on PHP, commonly deployed behind web servers like Nginx running PHP-FPM. Misconfigurations in how web servers handle path routing and script execution can sometimes expose internal application scripts to direct, unauthenticated access.
+**「Background」** Desktop AI applications and developer command-line tools frequently incorporate update checks, crash reporting, and usage analytics. However, deep hardware profiling and port scanning without prior user disclosure fall outside standard telemetry practices.
 
-**「Impact」** Administrators managing Cacti instances on Nginx and PHP-FPM must immediately restrict web access, add file existence checks to their PHP server blocks, set cgi.fix\_pathinfo to 0, and audit existing user accounts and SNMP strings for unauthorized changes.
+**「Impact」** Users can utilize the newly released open-source utility to scan their devices for artifacts left by the inspection module. The incident has raised compliance and legal concerns regarding unannounced data collection practices under privacy regulations like the GDPR.
 
-**Tags**: `#security`, `#vulnerability`, `#cacti`, `#nginx`, `#php-fpm`
+**「Community Discussion」** Hacker News commenters expressed strong concern over the unannounced scope of the hardware and proxy data collection, with several arguing it violates user privacy expectations and could lead to regulatory fines in regions like the European Union. Other users questioned how this behavior differs from standard software telemetry, debating the boundary between routine anti-abuse measures and invasive monitoring.
+
+**Tags**: `#artificial intelligence`, `#security`, `#privacy`, `#open source`, `#software engineering`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [NVIDIA Warp Framework Gains High Daily Star Growth on GitHub](https://github.com/NVIDIA/warp) ⭐️ 7.0/10
+### [Hacking the SpaceX Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) ⭐️ 8.0/10
 
-NVIDIA's Warp Python framework experienced significant activity, gaining 680 stars in a single day to reach a total of 8,518 stars on GitHub. The framework is designed for GPU-accelerated simulation, robotics, and machine learning workloads. The trending status reflects heightened developer interest in its capabilities.
+A technical presentation details the successful security analysis and hacking of a SpaceX Starlink user terminal. The research highlights vulnerabilities within the device architecture and documents the vendor's rapid response, including same-day patching of components like the TFTP daemon.
 
-github · NVIDIA · Dec 28, 16:17
+hackernews · ersinesen · Dec 28, 13:07 · [Discussion](https://news.ycombinator.com/item?id=51086990)
 
-**「Background」** NVIDIA Warp is a Python framework that enables high-performance simulation and graphics pipelines by running spatially and temporally discretized code directly on the GPU. It bridges standard Python workflows with native GPU execution for tasks like physics simulation and robotics.
+**「Background」** Starlink user terminals are complex consumer-grade satellite dishes containing specialized embedded systems, custom processors, and networking software designed to communicate directly with low Earth orbit satellites.
 
-**「Impact」** Developers working on simulation, robotics, and machine learning can leverage Warp to prototype and execute GPU-accelerated workloads directly within Python environments.
+**「Impact」** Security researchers and IoT vendors gain insight into advanced hardware-software co-design and the feasibility of rapid vendor patching cycles for critical infrastructure devices.
 
-**Tags**: `#python`, `#gpu acceleration`, `#robotics`, `#machine learning`, `#simulation`
+**「Community Discussion」** Commenters noted that SpaceX patched the reported vulnerabilities on the same calendar day, rewarded the researchers, and collaborated to further harden the software stack against similar exploits.
+
+**Tags**: `#security`, `#hardware`, `#networking`, `#embedded systems`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [MinerU Transforms Complex Documents Into LLM-Ready Formats](https://github.com/opendatalab/MinerU) ⭐️ 7.0/10
+### [China Submits First Draft Artificial Intelligence Law for NPC Review](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) ⭐️ 8.0/10
 
-Opendatalab's MinerU is an open-source Python repository that converts complex documents, including PDFs and Office files, into LLM-ready markdown and JSON formats. The project has gained significant traction on GitHub, reaching 88,005 total stars with a daily increase of 1,076 stars. It addresses data ingestion challenges specifically for agentic workflows.
+China's first draft Artificial Intelligence Law has been submitted to the Standing Committee of the National People's Congress for initial review. The draft consists of six chapters and 81 articles, establishing a regulatory framework that covers AI development, governance, international cooperation, risk prevention throughout the lifecycle, and classification-based supervision alongside corresponding legal liabilities.
 
-github · opendatalab · Dec 28, 16:17
+telegram · zaihuapd · Dec 28, 08:18
 
-**「Background」** Large language models and AI agents require clean, structured text inputs to process documents effectively, but standard file formats like PDFs often preserve layout rather than semantic structure. Tools like MinerU bridge this gap by parsing complex layouts into machine-readable formats.
+**「Background」** Regulatory efforts in AI have previously focused on specific technologies like generative AI and algorithms through targeted administrative measures. This draft represents the first comprehensive legislative attempt to govern the field at the national level.
 
-**「Impact」** Developers building RAG applications or agentic workflows can integrate MinerU to automate the conversion of unstructured documents into standardized markdown and JSON.
+**「Impact」** Organizations developing and deploying artificial intelligence in China will face mandatory compliance obligations, lifecycle risk management requirements, and tiered supervision standards once the draft is enacted into law.
 
-**Tags**: `#Artificial Intelligence`, `#Data Engineering`, `#Open Source`, `#Python`, `#Document Processing`
+**Tags**: `#artificial intelligence`, `#regulation`, `#china`, `#ai governance`, `#policy`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Running Linux on M4 Max Delivers Up to 2.8x Battery Life](https://axxzywastaken.github.io/aurora-feed/) ⭐️ 7.0/10
+### [Critical Cacti Vulnerability Allows Unauthenticated Admin Creation on Specific Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html) ⭐️ 8.0/10
 
-Running Linux on Apple's M4 Max chip achieves up to 2.8 times the battery life and significantly lower power consumption compared to macOS. Specifically, Linux idles at 2.56W compared to 4.78W on macOS, representing 46 percent less power and yielding an idle battery life of 39 hours versus 21 hours. These measurements were recorded under low screen brightness with 12-second sample intervals, benefiting from zero GPU wakeups for a static desktop and background tasks running solely on efficiency cores.
+A critical zero-day vulnerability affecting Cacti versions 1.2.0 through 1.2.31 allows unauthenticated attackers to create permanent administrator accounts. The flaw, tracked as GHSA-qpc4-4j9q-wc9g with a CVSS score of 9.8, manifests under specific nginx configurations that forward requests to PHP-FPM without first checking if the underlying file exists. No official patch or CVE identifier is currently available, though public proof-of-concept code has been released.
 
-hackernews · cwaffles · Dec 28, 00:56 · [Discussion](https://news.ycombinator.com/item?id=51080048)
+telegram · zaihuapd · Dec 28, 13:57
 
-**「Background」** Apple Silicon chips deliver high performance per watt, but running alternative operating systems like Linux on them requires reverse-engineered drivers and community-led kernel development to manage hardware components such as power management units and CPU core states.
+**「Background」** Cacti is an open-source network monitoring and graphing tool built on PHP that relies on web server configurations to properly handle request routing and script execution. Misconfigurations in the handling of PHP scripts by reverse proxies like nginx can expose underlying entry points to unauthorized users.
 
-**「Community Discussion」** Commenters noted that these efficiency gains could make Linux-powered MacBooks premier developer laptops, though users still desire complete hardware enablement like Metal or Vulkan parity and hardware Total Store Ordering access outside of Rosetta.
+**「Impact」** Administrators running vulnerable Cacti instances behind nginx should immediately implement mitigations such as restricting network access, updating the nginx PHP block to verify file existence, or setting \`cgi.fix\_pathinfo=0\`, while thoroughly reviewing existing user accounts and SNMP strings.
 
-**Tags**: `#Linux`, `#Apple Silicon`, `#Hardware`, `#Power Management`, `#Software Engineering`
+**Tags**: `#cybersecurity`, `#vulnerabilities`, `#web-servers`, `#nginx`, `#open-source`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [Unitree Open-Sources Dex5-S Dexterous Hand Pen-Spinning and Teleoperation Skills](https://x.com/UnitreeRobotics/status/2137506962111955271) ⭐️ 7.0/10
+### [BitterSecurity Releases Decepticon Autonomous Hacking Agent](https://github.com/BitterSecurity/Decepticon) ⭐️ 7.0/10
 
-Unitree has open-sourced the pen-spinning and visual teleoperation skills for its Dex5-S dexterous hand, publishing the corresponding code across two GitHub repositories. The visual teleoperation setup uses a camera to capture hand skeletons and maps them in real time to the 22-degree-of-freedom robotic hand with a reported feedback latency of 2 to 3 milliseconds. Additionally, the system supports calibration, pausing, recording, and camera switching functions.
+BitterSecurity has published Decepticon, an autonomous hacking agent built for red team operations and implemented in Python. The repository has rapidly gained popularity on GitHub, accumulating over 28,000 total stars alongside a daily surge of more than 1,500 stars.
 
-telegram · zaihuapd · Dec 28, 13:37
+github · BitterSecurity · Dec 28, 23:29
 
-**「Background」** Dexterous robotic hands require complex control algorithms to handle fine-motor tasks like manipulation and real-time motion retargeting from human operators. Visual teleoperation bridges human hand movements and robotic execution by translating optical tracking data into multi-joint actuation commands.
+**「Background」** Autonomous agents leverage large language models and automated execution loops to plan and carry out multi-step workflows with minimal human intervention. In cybersecurity, specialized frameworks are increasingly adapted to automate offensive reconnaissance and penetration testing tasks.
 
-**「Impact」** Robotics and AI researchers can now access, evaluate, and build upon Unitree's low-latency teleoperation and dynamic manipulation code for the Dex5-S hardware platform.
+**Tags**: `#artificial intelligence`, `#cybersecurity`, `#red teaming`, `#python`, `#autonomous agents`
 
-**Tags**: `#robotics`, `#open source`, `#artificial intelligence`, `#hardware`
+---
+
+<a id="item-tech-news-8"></a>
+### [NVIDIA Warp Framework for High-Performance GPU Simulation](https://github.com/NVIDIA/warp) ⭐️ 7.0/10
+
+NVIDIA Warp is an open-source Python framework designed for high-performance GPU-accelerated simulation, robotics, and machine learning applications. The repository recently gained significant traction on GitHub, accumulating 680 stars in a single day for a total of 8,671 stars.
+
+github · NVIDIA · Dec 28, 23:29
+
+**「Background」** High-performance simulation and robotics workloads often require heavy computation that benefits from parallel processing on graphics hardware. Frameworks like Warp aim to bridge Python's accessibility with low-level GPU acceleration for physics and machine learning tasks.
+
+**Tags**: `#Python`, `#GPU Acceleration`, `#Robotics`, `#Machine Learning`, `#Open Source`
+
+---
+
+<a id="item-tech-news-9"></a>
+### [lusor-ai/lusor: Deploying Real Mobile Devices in the Cloud for AI Agents](https://github.com/lusor-ai/lusor) ⭐️ 7.0/10
+
+The open-source TypeScript project lusor-ai/lusor has emerged on GitHub to let developers deploy real iOS and Android devices in the cloud at scale. Designed specifically to bring AI agents to mobile environments, the repository gained 922 stars in a single day, reaching a total of 2,568 stars.
+
+github · lusor-ai · Dec 28, 23:29
+
+**「Background」** AI agents typically operate in browser-based or server-side sandbox environments, making direct interaction with native mobile device interfaces and applications a significant infrastructure challenge. Integrating physical or emulated mobile devices into automated workflows usually requires managing complex hardware clusters or resource-heavy virtualization stacks.
+
+**「Impact」** Developers building autonomous AI agents can utilize this infrastructure to test, scrape, or execute native mobile application workflows directly on real cloud-hosted hardware.
+
+**Tags**: `#artificial intelligence`, `#mobile development`, `#cloud infrastructure`, `#open source`, `#typescript`
 
 ---
 
 ## Technology Blog
 
 <a id="item-tech-blog-1"></a>
-### [From Vendor Forks to Native Plugins in vLLM Ascend](https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin) ⭐️ 9.0/10
+### [From Vendor Forks to Native Plugins: Inside vLLM Ascend](https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin) ⭐️ 9.0/10
 
 rss · vLLM Blog · Dec 28, 00:00
 
-**「Background」** Running Ascend NPUs natively on vLLM previously required maintaining a lagging vendor fork or scattering device branches across the core codebase. To eliminate this maintenance burden, the Ascend team transitioned vllm-ascend into a native out-of-tree plugin architecture.
+**「Background」** Running Ascend NPUs natively on vLLM initially required maintaining a lagging vendor fork or scattering device-specific branches across core codebases. To eliminate this maintenance burden, the project evolved toward an out-of-tree plugin architecture designed to load hardware-specific runtimes dynamically at startup.
 
-**「Solution」** The author explains how vllm-ascend achieves native hardware performance and Day-0 model support by leveraging deep extension hooks across the stack rather than duplicating upstream code. Across multi-process boundaries, NPUPlatform and general entry points wire in runtime management and out-of-tree model definitions without leaking device state. For operators and composite layers, tools like CustomOp.register\_oot and PluggableLayer map over 30 core blocks and allow complex fusions—such as DeepSeek's Multi-head Latent Attention—to run directly on CANN kernels. Additionally, the Triton Dispatcher rebinds kernel references declaratively, customized KV cache dtype handlers and heterogeneous specs manage complex memory layouts, and BreakableACLGraphWrapper enables compilation-free static graph capture.
+**「Solution」** The vLLM Ascend architecture coordinates multi-process lifecycles by splitting responsibilities between the front-end API server, EngineCore, and device workers using lazy platform discovery and subprocess-wide extensions. To avoid monkey-patching, the author explains how the framework leverages deep extension hooks such as CustomOp.register\_oot for operator swaps and weight repacking into FRACTAL\_NZ layouts, PluggableLayer for multi-operator composite fusions like DeepSeek's MLA, and a Triton Dispatcher for non-module kernel overrides. Additionally, customized KV cache management supports pluggable dtypes, heterogeneous KVCacheSpec descriptors, and automated configuration building, while compilation-free BreakableACLGraphWrapper and UpdatableGraph handle static graph capture and in-place task updates.
 
-**「Takeaway」** Co-designing deep, well-placed extension hooks with upstream vLLM enables hardware vendors to deliver Day-0 performance and custom execution modes without sacrificing standard APIs or maintaining lagging forks. This extensible plugin model offers a transferable blueprint for building scalable, hardware-accelerated serving architectures.
+**「Takeaway」** Deep out-of-tree extension hooks and co-designed plugin interfaces allow hardware backends to achieve native performance and Day-0 model support without fragmenting the core serving engine.
 
-**Tags**: `#plugin-architecture`, `#llm-serving`, `#hardware-acceleration`, `#software-engineering`, `#python`
+**Tags**: `#vLLM`, `#Plugin Architecture`, `#Hardware Acceleration`, `#LLM Serving`, `#Systems Engineering`
+
+---
+
+<a id="item-tech-blog-2"></a>
+### [Serving the 482B MAGI-2 MoE Diffusion Model on vLLM-Omni](https://vllm.ai/blog/2026-12-29-magi2-day0) ⭐️ 8.0/10
+
+rss · vLLM Blog · Dec 29, 00:00
+
+**「Background」** Running Sand.ai's MAGI-2—a massive 482B-parameter multimodal MoE diffusion model generating synchronized video and stereo audio—presents extreme memory and bandwidth bottlenecks across modern GPUs.
+
+**「Solution」** The vLLM-Omni team implements day-zero support for MAGI-2 using Ulysses sequence parallelism combined with expert sharding across routing heads to keep communication overhead manageable. To curb memory pressure from the 463B routed expert parameters, the authors explore FlashInfer quantization variants, demonstrating that switching from native BF16 to NVFP4 cuts peak GPU memory from 173.42 GiB down to 89.41 GiB with minimal generation time delta. For attention bottlenecks over massive sequence lengths \(such as 226,800 video tokens\), the integration of Sol-Attn approximates non-critical block interactions while keeping audio and text dense. Furthermore, distributed layerwise offload \(DLO\) and interleaved weight streaming effectively hide host-to-device transfer latencies behind active compute layers on B300 hardware.
+
+**「Takeaway」** Serving extreme-scale multimodal MoE diffusion models requires a coordinated blend of sparse attention mechanisms, low-precision expert quantization, and overlapping weight transfers to reconcile massive memory footprints with acceptable latency.
+
+**Tags**: `#distributed-inference`, `#mixture-of-experts`, `#hardware-optimization`, `#quantization`, `#multimodal-ai`
 
 ---
 {% endraw %}
